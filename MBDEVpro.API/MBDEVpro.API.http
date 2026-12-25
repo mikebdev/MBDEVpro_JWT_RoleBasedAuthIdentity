@@ -1,0 +1,11 @@
+@MBDdevpro_JWT_RoleBasedAuthIdentity_HostAddress = http://localhost:5095
+
+GET {{MBDdevpro_JWT_RoleBasedAuthIdentity_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{MBDdevpro_JWT_RoleBasedAuthIdentity_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

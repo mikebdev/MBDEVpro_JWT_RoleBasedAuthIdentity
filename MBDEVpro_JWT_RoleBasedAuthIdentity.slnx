@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MBDEVpro.API/MBDEVpro.API.csproj" />
+  <Project Path="MBDEVpro.Client/MBDEVpro.Client.csproj" Id="45323cd9-fe4f-4517-9c65-277cf7f5eb00" />
+</Solution>
