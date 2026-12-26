@@ -9,6 +9,14 @@ namespace MBDEVpro.API.Controllers
     [ApiController]
     public class AdminController : ControllerBase
     {
+
+
+        /// <summary>
+        /// endpoint that allows an admin to access admin-specific functionality. This endpoint requires the user to be authenticated and have the "Admin" role.
+        /// api/Admin
+        /// </summary>
+        /// <param name="model"></param> // test endpoint using Postman with GET method and Authorization Bearer Token
+        /// <returns></returns>
         [HttpGet]
         public IActionResult Get()
         {

@@ -33,6 +33,7 @@ namespace MBDEVpro.API.Controllers
 
         /// <summary>
         /// User registration endpoint that creates a new user in the system.
+        /// api/Account/Register
         /// </summary>
         /// <param name="model"></param>
         /// <returns></returns>
@@ -70,6 +71,7 @@ namespace MBDEVpro.API.Controllers
 
         /// <summary>
         /// User login endpoint that authenticates the user and generates a JWT token upon successful authentication.
+        /// api/Account/login
         /// </summary>
         /// <param name="model"></param>
         /// <returns>Token</returns>
@@ -135,6 +137,7 @@ namespace MBDEVpro.API.Controllers
 
         /// <summary>
         /// endpoint that allows an admin to assign a role to a user. This endpoint requires the user to be authenticated and have the "Admin" role.
+        /// api/Account/add-role
         /// </summary>
         /// <param name="role"></param>
         /// <returns></returns>
@@ -169,6 +172,7 @@ namespace MBDEVpro.API.Controllers
 
         /// <summary>
         /// endpoint that allows an admin to assign a role to a user. This endpoint requires the user to be authenticated and have the "Admin" role.
+        /// api/Account/assign-role
         /// </summary>
         /// <param name="role"></param>
         /// <returns></returns>
